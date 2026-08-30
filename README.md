@@ -47,6 +47,7 @@ I'm a mechanical engineering researcher at **UNIST**, working at the intersectio
 
 ## Experience
 
+- 🏁 **Referee**, 29th RoboRacer Autonomous Racing Competition _(Aug. 2026)_
 - 🏁 **Referee**, RoboRacer PNU-HYUNSONG CHAMPIONSHIP _(Jan. 2026)_
 - 🏁 **Referee**, ICCAS F1TENTH Korea Championship _(Nov. 2025)_
 - 👨‍🎓 **Trainee**, Hyundai Motor 2023 H-Mobility Class — Autonomous Driving _(Jul. 2023 – Sep. 2023)_
