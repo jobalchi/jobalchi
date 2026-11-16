@@ -13,7 +13,7 @@ for autonomous driving systems.
   <img src="https://img.shields.io/badge/GitHub-jobalchi-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
 </a>
 <a href="https://jobalchi.github.io">
-  <img src="https://img.shields.io/badge/Portfolio-jobalchi.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" />
+  <img src="https://img.shields.io/badge/WEBSITE-jobalchi.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
 </a>
 </div>
 
