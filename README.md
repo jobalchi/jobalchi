@@ -47,6 +47,7 @@ I'm a mechanical engineering researcher at **UNIST**, working at the intersectio
 
 ## Experience
 
+- 🔬 **Researcher**, High-assurance Mobility Control Lab, UNIST _(Sep. 2026 – Nov. 2026)_
 - 🏁 **Referee**, 29th RoboRacer Autonomous Racing Competition _(Aug. 2026)_
 - 🏁 **Referee**, RoboRacer PNU-HYUNSONG CHAMPIONSHIP _(Jan. 2026)_
 - 🏁 **Referee**, ICCAS F1TENTH Korea Championship _(Nov. 2025)_
