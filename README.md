@@ -91,6 +91,9 @@ I'm always open to conversations about autonomous systems, research, and collabo
   <a href="https://jobalchi.github.io/assets/files/Seongjun_Lee_CV.pdf">
     <img src="https://img.shields.io/badge/Curriculum_Vitae-7C3AED?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Curriculum Vitae" />
   </a>
+  <a href="https://jobalchi.github.io/assets/files/Seongjun_Lee_Portfolio.pdf">
+    <img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Portfolio" />
+  </a>
 </p>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0F172A,50:2563EB,100:22D3EE&section=footer)
